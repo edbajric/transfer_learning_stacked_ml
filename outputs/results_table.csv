@@ -1,13 +1,13 @@
 Model,Target,Setup,R2,MSE,RMSE,MAE
 RandomForest,Y1,Baseline,0.9976,0.2462,0.4962,0.3572
 GradientBoosting,Y1,Baseline,0.9975,0.2653,0.5151,0.3861
+MLPRegressor,Y1,Baseline,0.9963,0.387,0.6221,0.4473
 SVR,Y1,Baseline,0.9511,5.0979,2.2578,1.2558
-MLPRegressor,Y1,Baseline,0.9422,6.0214,2.4539,1.6896
 Stacking (RF+GB+SVR),Y1,Stacking,0.9978,0.2306,0.4802,0.3569
+MLPRegressor,Y2,Baseline,0.979,1.9495,1.3963,1.0257
 GradientBoosting,Y2,Baseline,0.9752,2.2935,1.5144,1.0573
 RandomForest,Y2,Baseline,0.968,2.9663,1.7223,1.0722
 SVR,Y2,Baseline,0.9217,7.257,2.6939,1.6893
-MLPRegressor,Y2,Baseline,0.9213,7.2891,2.6998,1.9567
 Stacking (RF+GB+SVR),Y2,Stacking,0.9753,2.29,1.5133,1.0564
 GradientBoosting (Transfer),Y2,Transfer,0.9651,3.2299,1.7972,1.1308
 Stacking (Transfer),Y2,Transfer,0.9645,3.2922,1.8144,1.1375
